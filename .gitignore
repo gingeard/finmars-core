@@ -172,3 +172,8 @@ finmars-core.iml
 finmars-core.iml
 
 *.sql
+
+# Gas Town (added by gt)
+.runtime/
+.claude/commands/
+.logs/
